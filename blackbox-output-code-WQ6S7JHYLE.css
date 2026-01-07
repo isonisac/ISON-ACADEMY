@@ -1,0 +1,22 @@
+body {
+    font-family: Arial, sans-serif;
+}
+
+.hero {
+    background-image: url('https://via.placeholder.com/1920x600?text=ISON+ACADEMY'); /* Replace with a real image */
+    background-size: cover;
+    color: white;
+}
+
+.hero h1 {
+    font-size: 3rem;
+}
+
+section {
+    padding: 60px 0;
+}
+
+#contactForm {
+    max-width: 600px;
+    margin: 0 auto;
+}
